@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>F1 Formula 1 RSS Feeds</title>
-    <dateCreated>2026-09-14T13:06:24.942384</dateCreated>
+    <dateCreated>2026-09-14T13:07:47.893869</dateCreated>
     <ownerName>Redactielinks</ownerName>
     <description>Formula 1 RSS feeds collection including news websites, podcasts, vlogs, teams, team principals, drivers and analysts</description>
   </head>
@@ -104,6 +104,26 @@
         <outline type="rss" text="Tommo F1" title="Tommo F1" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCmQ_k3fB7gW0eG2jXNq9sjw" language="EN" source_type="Vlog"/>
         <outline type="rss" text="Aldas F1" title="Aldas F1" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCT-E_e4b-K6P3C8vE5d7xDw" language="EN" source_type="Vlog"/>
         <outline type="rss" text="Formel1.de YouTube" title="Formel1.de YouTube" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCaUq8Z8z5T8N5-U9zU9_vJw" language="DE" source_type="Vlog"/>
+        <outline type="rss" text="Will Buxton" title="Will Buxton" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCdDvXbK7xEhCnhHkBzZfMIg" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Nico Rosberg" title="Nico Rosberg" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCkGKe3LH-uo3oO8D8-aZQqg" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="David Coulthard" title="David Coulthard" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCU-Rw8SyGLJP2eL-5SHKHtg" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Jenson Button" title="Jenson Button" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC3rqyXrTy_PqLAd-R4KpjWg" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Daniel Ricciardo" title="Daniel Ricciardo" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCfhK74gV84s0JkL6eLfbAqQ" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="F1 ANALYSIS by Albert FABREGA" title="F1 ANALYSIS by Albert FABREGA" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC8Q2iKlEzFfQ0p8A4WrZHrQ" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Formula Scout" title="Formula Scout" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCWqPTYIrx2v6ZahWY31K-JA" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Chain Bear F1" title="Chain Bear F1" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCs2jaJ_-5X1zXupmPKJS_Rg" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Motorsport Explained" title="Motorsport Explained" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCB-b5SmFBgzB19gZNv0TCnw" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Seb the Stag" title="Seb the Stag" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCHEz6RvPfRxGPE_uBL02nBg" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Apex Corner" title="Apex Corner" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC4sIiOkSy-zRxVr8TDj4jIw" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Alphamaxnova1" title="Alphamaxnova1" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCv5KlqyrVgqjEb7w5tq5SqA" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Driver61" title="Driver61" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCppvlMzXE5a9lhCNKlMyGDA" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Mod Garage" title="Mod Garage" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCOhGq0K2tquKc8K5gNf2bKA" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="The Race" title="The Race" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC0K8bfKPcIBzZfLCJ6LxKfQ" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Daily F1" title="Daily F1" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC3Qb9e6Bvjg5YdVPk8Uc4Pg" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Beyond the Grid" title="Beyond the Grid" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCZ_DzCjLDiRJ0LwSViFZCPg" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="GP Fans F1 TV Show" title="GP Fans F1 TV Show" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCGLAFh3RcPMKSdKCEW9FIJw" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="PitLane Café" title="PitLane Café" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCzfB2s0HL1FDMaVfqk4N9Rg" language="NL" source_type="Vlog"/>
+        <outline type="rss" text="Ziggo Sport Racing" title="Ziggo Sport Racing" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC0VpRPo_2yMrqfRhSv8_0nQ" language="NL" source_type="Vlog"/>
       </outline>
     </outline>
   </body>
