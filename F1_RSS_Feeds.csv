@@ -1,0 +1,78 @@
+Categorie,Entiteit_Bron,Taal,Type,RSS_URL
+Nieuwssite,Formule1.nl,NL,Website,https://www.formule1.nl/feed/
+Nieuwssite,Motorsport.com (NL),NL,Website,https://nl.motorsport.com/rss/f1/news/
+Nieuwssite,GPUpdate / RacingNews365,NL,Website,https://racingnews365.nl/feed
+Nieuwssite,GPToday.net,NL,Website,https://www.gptoday.net/nl/rss
+Nieuwssite,Autosport.com,EN,Website,https://www.autosport.com/rss/f1/news/
+Nieuwssite,Motorsport.com (Global),EN,Website,https://www.motorsport.com/rss/f1/news/
+Nieuwssite,RaceFans.net,EN,Website,https://www.racefans.net/feed/
+Nieuwssite,PlanetF1,EN,Website,https://www.planetf1.com/feed
+Nieuwssite,The Race,EN,Website,https://the-race.com/feed/
+Nieuwssite,Motorsport-Total.com,DE,Website,https://www.motorsport-total.com/rss/f1
+Nieuwssite,Formel1.de,DE,Website,https://www.formel1.de/rss
+Nieuwssite,Auto Motor und Sport (F1),DE,Website,https://www.auto-motor-und-sport.de/formel-1/rss.xml
+Podcast,F1 aan Tafel,NL,Podcast,https://feeds.buzzsprout.com/791533.rss
+Podcast,The Race F1 Podcast,EN,Podcast,https://feeds.acast.com/public/shows/the-race-f1-podcast
+Podcast,Beyond the Grid (Officieel F1),EN,Podcast,https://feeds.megaphone.fm/beyond-the-grid
+Podcast,F1: Chequered Flag (BBC),EN,Podcast,https://podcasts.files.bbci.co.uk/b007044l.rss
+Podcast,Sky Sports F1 Podcast,EN,Podcast,https://feeds.acast.com/public/shows/sky-sports-f1-podcast
+Podcast,Starting Grid (Formel1.de),DE,Podcast,https://startinggrid.podigee.io/feed/mp3
+YouTube Vlog,Formule 1 Magazine NL,NL,Vlog,https://www.youtube.com/feeds/videos.xml?channel_id=UCbA_bLd_Z6w0-g4xXj5p97A
+YouTube Vlog,F1 Official Channel,EN,Vlog,https://www.youtube.com/feeds/videos.xml?channel_id=UCB_qr75-ydFVKSF9Dmo6izg
+YouTube Vlog,Tommo F1,EN,Vlog,https://www.youtube.com/feeds/videos.xml?channel_id=UCmQ_k3fB7gW0eG2jXNq9sjw
+YouTube Vlog,Aldas F1,EN,Vlog,https://www.youtube.com/feeds/videos.xml?channel_id=UCT-E_e4b-K6P3C8vE5d7xDw
+YouTube Vlog,Formel1.de YouTube,DE,Vlog,https://www.youtube.com/feeds/videos.xml?channel_id=UCaUq8Z8z5T8N5-U9zU9_vJw
+Team,Oracle Red Bull Racing,NL,Google Search,https://news.google.com/rss/search?q=Red+Bull+Racing+F1&hl=nl&gl=NL&ceid=NL:nl
+Team,Scuderia Ferrari,EN,Google Search,https://news.google.com/rss/search?q=Scuderia+Ferrari+F1&hl=en-US&gl=US&ceid=US:en
+Team,McLaren F1 Team,EN,Google Search,https://news.google.com/rss/search?q=McLaren+F1+Team&hl=en-US&gl=US&ceid=US:en
+Team,Mercedes-AMG Petronas,DE,Google Search,https://news.google.com/rss/search?q=Mercedes-AMG+F1+Team&hl=de&gl=DE&ceid=DE:de
+Team,Aston Martin Aramco,EN,Google Search,https://news.google.com/rss/search?q=Aston+Martin+F1+Team&hl=en-US&gl=US&ceid=US:en
+Team,Alpine F1 Team,EN,Google Search,https://news.google.com/rss/search?q=Alpine+F1+Team&hl=en-US&gl=US&ceid=US:en
+Team,Williams Racing,EN,Google Search,https://news.google.com/rss/search?q=Williams+Racing+F1&hl=en-US&gl=US&ceid=US:en
+Team,MoneyGram Haas F1,EN,Google Search,https://news.google.com/rss/search?q=Haas+F1+Team&hl=en-US&gl=US&ceid=US:en
+Team,Stake F1 Team / Audi,DE,Google Search,https://news.google.com/rss/search?q=Sauber+Audi+F1+Team&hl=de&gl=DE&ceid=DE:de
+Team,Visa Cash App RB,EN,Google Search,https://news.google.com/rss/search?q=Racing+Bulls+F1&hl=en-US&gl=US&ceid=US:en
+Teamleider,Christian Horner,EN,Google Search,https://news.google.com/rss/search?q=Christian+Horner+F1&hl=en-US&gl=US&ceid=US:en
+Teamleider,Toto Wolff,DE,Google Search,https://news.google.com/rss/search?q=Toto+Wolff+Mercedes&hl=de&gl=DE&ceid=DE:de
+Teamleider,Frederic Vasseur,EN,Google Search,https://news.google.com/rss/search?q=Frederic+Vasseur+Ferrari&hl=en-US&gl=US&ceid=US:en
+Teamleider,Andrea Stella,EN,Google Search,https://news.google.com/rss/search?q=Andrea+Stella+McLaren&hl=en-US&gl=US&ceid=US:en
+Teamleider,James Vowles,EN,Google Search,https://news.google.com/rss/search?q=James+Vowles+Williams&hl=en-US&gl=US&ceid=US:en
+Teamleider,Mike Krack,DE,Google Search,https://news.google.com/rss/search?q=Mike+Krack+Aston+Martin&hl=de&gl=DE&ceid=DE:de
+Teamleider,Ayao Komatsu,EN,Google Search,https://news.google.com/rss/search?q=Ayao+Komatsu+Haas&hl=en-US&gl=US&ceid=US:en
+Teamleider,Mattia Binotto,DE,Google Search,https://news.google.com/rss/search?q=Mattia+Binotto+Audi+Sauber&hl=de&gl=DE&ceid=DE:de
+FIA / F1 Management,Mohammed Ben Sulayem,EN,Google Search,https://news.google.com/rss/search?q=Mohammed+Ben+Sulayem+FIA&hl=en-US&gl=US&ceid=US:en
+FIA / F1 Management,Stefano Domenicali,EN,Google Search,https://news.google.com/rss/search?q=Stefano+Domenicali+Formula+1&hl=en-US&gl=US&ceid=US:en
+FIA / F1 Management,Nikolas Tombazis,EN,Google Search,https://news.google.com/rss/search?q=Nikolas+Tombazis+FIA&hl=en-US&gl=US&ceid=US:en
+Coureur,Max Verstappen,NL,Google Search,https://news.google.com/rss/search?q=Max+Verstappen+Formule+1&hl=nl&gl=NL&ceid=NL:nl
+Coureur,Lewis Hamilton,EN,Google Search,https://news.google.com/rss/search?q=Lewis+Hamilton+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Lando Norris,EN,Google Search,https://news.google.com/rss/search?q=Lando+Norris+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Charles Leclerc,EN,Google Search,https://news.google.com/rss/search?q=Charles+Leclerc+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,George Russell,EN,Google Search,https://news.google.com/rss/search?q=George+Russell+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Oscar Piastri,EN,Google Search,https://news.google.com/rss/search?q=Oscar+Piastri+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Fernando Alonso,EN,Google Search,https://news.google.com/rss/search?q=Fernando+Alonso+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Carlos Sainz,EN,Google Search,https://news.google.com/rss/search?q=Carlos+Sainz+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Kimi Antonelli,EN,Google Search,https://news.google.com/rss/search?q=Kimi+Antonelli+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Nico Hulkenberg,DE,Google Search,https://news.google.com/rss/search?q=Nico+Huelkenberg+F1&hl=de&gl=DE&ceid=DE:de
+Coureur,Liam Lawson,EN,Google Search,https://news.google.com/rss/search?q=Liam+Lawson+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Franco Colapinto,EN,Google Search,https://news.google.com/rss/search?q=Franco+Colapinto+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Oliver Bearman,EN,Google Search,https://news.google.com/rss/search?q=Oliver+Bearman+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Gabriel Bortoleto,EN,Google Search,https://news.google.com/rss/search?q=Gabriel+Bortoleto+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Isack Hadjar,EN,Google Search,https://news.google.com/rss/search?q=Isack+Hadjar+F1&hl=en-US&gl=US&ceid=US:en
+Coureur,Arvid Lindblad,EN,Google Search,https://news.google.com/rss/search?q=Arvid+Lindblad+F1&hl=en-US&gl=US&ceid=US:en
+Reserve Coureur,Mick Schumacher,DE,Google Search,https://news.google.com/rss/search?q=Mick+Schumacher+F1&hl=de&gl=DE&ceid=DE:de
+Reserve Coureur,Jack Doohan,EN,Google Search,https://news.google.com/rss/search?q=Jack+Doohan+F1&hl=en-US&gl=US&ceid=US:en
+Reserve Coureur,Felipe Drugovich,EN,Google Search,https://news.google.com/rss/search?q=Felipe+Drugovich+F1&hl=en-US&gl=US&ceid=US:en
+Oud-coureur,Sebastian Vettel,DE,Google Search,https://news.google.com/rss/search?q=Sebastian+Vettel+Formel+1&hl=de&gl=DE&ceid=DE:de
+Oud-coureur,Daniel Ricciardo,EN,Google Search,https://news.google.com/rss/search?q=Daniel+Ricciardo+F1&hl=en-US&gl=US&ceid=US:en
+Oud-coureur,Kimi Raikkonen,EN,Google Search,https://news.google.com/rss/search?q=Kimi+Raikkonen+F1&hl=en-US&gl=US&ceid=US:en
+Oud-coureur,Michael Schumacher,DE,Google Search,https://news.google.com/rss/search?q=Michael+Schumacher+Formel+1&hl=de&gl=DE&ceid=DE:de
+Oud-coureur,Jenson Button,EN,Google Search,https://news.google.com/rss/search?q=Jenson+Button+F1&hl=en-US&gl=US&ceid=US:en
+Oud-coureur,Nico Rosberg,DE,Google Search,https://news.google.com/rss/search?q=Nico+Rosberg+Formel+1&hl=de&gl=DE&ceid=DE:de
+Oud-coureur,David Coulthard,EN,Google Search,https://news.google.com/rss/search?q=David+Coulthard+F1&hl=en-US&gl=US&ceid=US:en
+Presentator / Analist,Will Buxton,EN,Google Search,https://news.google.com/rss/search?q=Will+Buxton+F1&hl=en-US&gl=US&ceid=US:en
+Presentator / Analist,Martin Brundle,EN,Google Search,https://news.google.com/rss/search?q=Martin+Brundle+Sky+F1&hl=en-US&gl=US&ceid=US:en
+Presentator / Analist,Ted Kravitz,EN,Google Search,https://news.google.com/rss/search?q=Ted+Kravitz+F1&hl=en-US&gl=US&ceid=US:en
+Presentator / Analist,Robert Doornbos,NL,Google Search,https://news.google.com/rss/search?q=Robert+Doornbos+Formule+1&hl=nl&gl=NL&ceid=NL:nl
+Presentator / Analist,Amber Brantsen,NL,Google Search,https://news.google.com/rss/search?q=Amber+Brantsen+Viaplay+F1&hl=nl&gl=NL&ceid=NL:nl
+Presentator / Analist,Ralf Schumacher,DE,Google Search,https://news.google.com/rss/search?q=Ralf+Schumacher+Sky+F1&hl=de&gl=DE&ceid=DE:de
+Presentator / Analist,Jolyon Palmer,EN,Google Search,https://news.google.com/rss/search?q=Jolyon+Palmer+F1+TV&hl=en-US&gl=US&ceid=US:en
