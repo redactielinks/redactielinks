@@ -2,107 +2,109 @@
 <opml version="2.0">
   <head>
     <title>F1 Formula 1 RSS Feeds</title>
-    <dateCreated>2026-09-14T12:37:54.915108</dateCreated>
+    <dateCreated>2026-09-14T13:06:24.942384</dateCreated>
     <ownerName>Redactielinks</ownerName>
     <description>Formula 1 RSS feeds collection including news websites, podcasts, vlogs, teams, team principals, drivers and analysts</description>
   </head>
   <body>
-    <outline text="Coureur" title="Coureur">
-      <outline type="rss" text="Max Verstappen" title="Max Verstappen" xmlUrl="https://news.google.com/rss/search?q=Max+Verstappen+Formule+1&amp;hl=nl&amp;gl=NL&amp;ceid=NL:nl" language="NL" source_type="Google Search"/>
-      <outline type="rss" text="Lewis Hamilton" title="Lewis Hamilton" xmlUrl="https://news.google.com/rss/search?q=Lewis+Hamilton+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Lando Norris" title="Lando Norris" xmlUrl="https://news.google.com/rss/search?q=Lando+Norris+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Charles Leclerc" title="Charles Leclerc" xmlUrl="https://news.google.com/rss/search?q=Charles+Leclerc+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="George Russell" title="George Russell" xmlUrl="https://news.google.com/rss/search?q=George+Russell+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Oscar Piastri" title="Oscar Piastri" xmlUrl="https://news.google.com/rss/search?q=Oscar+Piastri+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Fernando Alonso" title="Fernando Alonso" xmlUrl="https://news.google.com/rss/search?q=Fernando+Alonso+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Carlos Sainz" title="Carlos Sainz" xmlUrl="https://news.google.com/rss/search?q=Carlos+Sainz+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Kimi Antonelli" title="Kimi Antonelli" xmlUrl="https://news.google.com/rss/search?q=Kimi+Antonelli+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Nico Hulkenberg" title="Nico Hulkenberg" xmlUrl="https://news.google.com/rss/search?q=Nico+Huelkenberg+F1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
-      <outline type="rss" text="Liam Lawson" title="Liam Lawson" xmlUrl="https://news.google.com/rss/search?q=Liam+Lawson+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Franco Colapinto" title="Franco Colapinto" xmlUrl="https://news.google.com/rss/search?q=Franco+Colapinto+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Oliver Bearman" title="Oliver Bearman" xmlUrl="https://news.google.com/rss/search?q=Oliver+Bearman+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Gabriel Bortoleto" title="Gabriel Bortoleto" xmlUrl="https://news.google.com/rss/search?q=Gabriel+Bortoleto+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Isack Hadjar" title="Isack Hadjar" xmlUrl="https://news.google.com/rss/search?q=Isack+Hadjar+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Arvid Lindblad" title="Arvid Lindblad" xmlUrl="https://news.google.com/rss/search?q=Arvid+Lindblad+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-    </outline>
-    <outline text="FIA / F1 Management" title="FIA / F1 Management">
-      <outline type="rss" text="Mohammed Ben Sulayem" title="Mohammed Ben Sulayem" xmlUrl="https://news.google.com/rss/search?q=Mohammed+Ben+Sulayem+FIA&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Stefano Domenicali" title="Stefano Domenicali" xmlUrl="https://news.google.com/rss/search?q=Stefano+Domenicali+Formula+1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Nikolas Tombazis" title="Nikolas Tombazis" xmlUrl="https://news.google.com/rss/search?q=Nikolas+Tombazis+FIA&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-    </outline>
-    <outline text="Nieuwssite" title="Nieuwssite">
-      <outline type="rss" text="Formule1.nl" title="Formule1.nl" xmlUrl="https://www.formule1.nl/feed/" language="NL" source_type="Website"/>
-      <outline type="rss" text="Motorsport.com (NL)" title="Motorsport.com (NL)" xmlUrl="https://nl.motorsport.com/rss/f1/news/" language="NL" source_type="Website"/>
-      <outline type="rss" text="GPUpdate / RacingNews365" title="GPUpdate / RacingNews365" xmlUrl="https://racingnews365.nl/feed" language="NL" source_type="Website"/>
-      <outline type="rss" text="GPToday.net" title="GPToday.net" xmlUrl="https://www.gptoday.net/nl/rss" language="NL" source_type="Website"/>
-      <outline type="rss" text="Autosport.com" title="Autosport.com" xmlUrl="https://www.autosport.com/rss/f1/news/" language="EN" source_type="Website"/>
-      <outline type="rss" text="Motorsport.com (Global)" title="Motorsport.com (Global)" xmlUrl="https://www.motorsport.com/rss/f1/news/" language="EN" source_type="Website"/>
-      <outline type="rss" text="RaceFans.net" title="RaceFans.net" xmlUrl="https://www.racefans.net/feed/" language="EN" source_type="Website"/>
-      <outline type="rss" text="PlanetF1" title="PlanetF1" xmlUrl="https://www.planetf1.com/feed" language="EN" source_type="Website"/>
-      <outline type="rss" text="The Race" title="The Race" xmlUrl="https://the-race.com/feed/" language="EN" source_type="Website"/>
-      <outline type="rss" text="Motorsport-Total.com" title="Motorsport-Total.com" xmlUrl="https://www.motorsport-total.com/rss/f1" language="DE" source_type="Website"/>
-      <outline type="rss" text="Formel1.de" title="Formel1.de" xmlUrl="https://www.formel1.de/rss" language="DE" source_type="Website"/>
-      <outline type="rss" text="Auto Motor und Sport (F1)" title="Auto Motor und Sport (F1)" xmlUrl="https://www.auto-motor-und-sport.de/formel-1/rss.xml" language="DE" source_type="Website"/>
-    </outline>
-    <outline text="Oud-coureur" title="Oud-coureur">
-      <outline type="rss" text="Sebastian Vettel" title="Sebastian Vettel" xmlUrl="https://news.google.com/rss/search?q=Sebastian+Vettel+Formel+1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
-      <outline type="rss" text="Daniel Ricciardo" title="Daniel Ricciardo" xmlUrl="https://news.google.com/rss/search?q=Daniel+Ricciardo+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Kimi Raikkonen" title="Kimi Raikkonen" xmlUrl="https://news.google.com/rss/search?q=Kimi+Raikkonen+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Michael Schumacher" title="Michael Schumacher" xmlUrl="https://news.google.com/rss/search?q=Michael+Schumacher+Formel+1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
-      <outline type="rss" text="Jenson Button" title="Jenson Button" xmlUrl="https://news.google.com/rss/search?q=Jenson+Button+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Nico Rosberg" title="Nico Rosberg" xmlUrl="https://news.google.com/rss/search?q=Nico+Rosberg+Formel+1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
-      <outline type="rss" text="David Coulthard" title="David Coulthard" xmlUrl="https://news.google.com/rss/search?q=David+Coulthard+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-    </outline>
-    <outline text="Podcast" title="Podcast">
-      <outline type="rss" text="F1 aan Tafel" title="F1 aan Tafel" xmlUrl="https://feeds.buzzsprout.com/791533.rss" language="NL" source_type="Podcast"/>
-      <outline type="rss" text="The Race F1 Podcast" title="The Race F1 Podcast" xmlUrl="https://feeds.acast.com/public/shows/the-race-f1-podcast" language="EN" source_type="Podcast"/>
-      <outline type="rss" text="Beyond the Grid (Officieel F1)" title="Beyond the Grid (Officieel F1)" xmlUrl="https://feeds.megaphone.fm/beyond-the-grid" language="EN" source_type="Podcast"/>
-      <outline type="rss" text="F1: Chequered Flag (BBC)" title="F1: Chequered Flag (BBC)" xmlUrl="https://podcasts.files.bbci.co.uk/b007044l.rss" language="EN" source_type="Podcast"/>
-      <outline type="rss" text="Sky Sports F1 Podcast" title="Sky Sports F1 Podcast" xmlUrl="https://feeds.acast.com/public/shows/sky-sports-f1-podcast" language="EN" source_type="Podcast"/>
-      <outline type="rss" text="Starting Grid (Formel1.de)" title="Starting Grid (Formel1.de)" xmlUrl="https://startinggrid.podigee.io/feed/mp3" language="DE" source_type="Podcast"/>
-    </outline>
-    <outline text="Presentator / Analist" title="Presentator / Analist">
-      <outline type="rss" text="Will Buxton" title="Will Buxton" xmlUrl="https://news.google.com/rss/search?q=Will+Buxton+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Martin Brundle" title="Martin Brundle" xmlUrl="https://news.google.com/rss/search?q=Martin+Brundle+Sky+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Ted Kravitz" title="Ted Kravitz" xmlUrl="https://news.google.com/rss/search?q=Ted+Kravitz+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Robert Doornbos" title="Robert Doornbos" xmlUrl="https://news.google.com/rss/search?q=Robert+Doornbos+Formule+1&amp;hl=nl&amp;gl=NL&amp;ceid=NL:nl" language="NL" source_type="Google Search"/>
-      <outline type="rss" text="Amber Brantsen" title="Amber Brantsen" xmlUrl="https://news.google.com/rss/search?q=Amber+Brantsen+Viaplay+F1&amp;hl=nl&amp;gl=NL&amp;ceid=NL:nl" language="NL" source_type="Google Search"/>
-      <outline type="rss" text="Ralf Schumacher" title="Ralf Schumacher" xmlUrl="https://news.google.com/rss/search?q=Ralf+Schumacher+Sky+F1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
-      <outline type="rss" text="Jolyon Palmer" title="Jolyon Palmer" xmlUrl="https://news.google.com/rss/search?q=Jolyon+Palmer+F1+TV&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-    </outline>
-    <outline text="Reserve Coureur" title="Reserve Coureur">
-      <outline type="rss" text="Mick Schumacher" title="Mick Schumacher" xmlUrl="https://news.google.com/rss/search?q=Mick+Schumacher+F1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
-      <outline type="rss" text="Jack Doohan" title="Jack Doohan" xmlUrl="https://news.google.com/rss/search?q=Jack+Doohan+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Felipe Drugovich" title="Felipe Drugovich" xmlUrl="https://news.google.com/rss/search?q=Felipe+Drugovich+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-    </outline>
-    <outline text="Team" title="Team">
-      <outline type="rss" text="Oracle Red Bull Racing" title="Oracle Red Bull Racing" xmlUrl="https://news.google.com/rss/search?q=Red+Bull+Racing+F1&amp;hl=nl&amp;gl=NL&amp;ceid=NL:nl" language="NL" source_type="Google Search"/>
-      <outline type="rss" text="Scuderia Ferrari" title="Scuderia Ferrari" xmlUrl="https://news.google.com/rss/search?q=Scuderia+Ferrari+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="McLaren F1 Team" title="McLaren F1 Team" xmlUrl="https://news.google.com/rss/search?q=McLaren+F1+Team&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Mercedes-AMG Petronas" title="Mercedes-AMG Petronas" xmlUrl="https://news.google.com/rss/search?q=Mercedes-AMG+F1+Team&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
-      <outline type="rss" text="Aston Martin Aramco" title="Aston Martin Aramco" xmlUrl="https://news.google.com/rss/search?q=Aston+Martin+F1+Team&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Alpine F1 Team" title="Alpine F1 Team" xmlUrl="https://news.google.com/rss/search?q=Alpine+F1+Team&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Williams Racing" title="Williams Racing" xmlUrl="https://news.google.com/rss/search?q=Williams+Racing+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="MoneyGram Haas F1" title="MoneyGram Haas F1" xmlUrl="https://news.google.com/rss/search?q=Haas+F1+Team&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Stake F1 Team / Audi" title="Stake F1 Team / Audi" xmlUrl="https://news.google.com/rss/search?q=Sauber+Audi+F1+Team&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
-      <outline type="rss" text="Visa Cash App RB" title="Visa Cash App RB" xmlUrl="https://news.google.com/rss/search?q=Racing+Bulls+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-    </outline>
-    <outline text="Teamleider" title="Teamleider">
-      <outline type="rss" text="Christian Horner" title="Christian Horner" xmlUrl="https://news.google.com/rss/search?q=Christian+Horner+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Toto Wolff" title="Toto Wolff" xmlUrl="https://news.google.com/rss/search?q=Toto+Wolff+Mercedes&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
-      <outline type="rss" text="Frederic Vasseur" title="Frederic Vasseur" xmlUrl="https://news.google.com/rss/search?q=Frederic+Vasseur+Ferrari&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Andrea Stella" title="Andrea Stella" xmlUrl="https://news.google.com/rss/search?q=Andrea+Stella+McLaren&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="James Vowles" title="James Vowles" xmlUrl="https://news.google.com/rss/search?q=James+Vowles+Williams&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Mike Krack" title="Mike Krack" xmlUrl="https://news.google.com/rss/search?q=Mike+Krack+Aston+Martin&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
-      <outline type="rss" text="Ayao Komatsu" title="Ayao Komatsu" xmlUrl="https://news.google.com/rss/search?q=Ayao+Komatsu+Haas&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
-      <outline type="rss" text="Mattia Binotto" title="Mattia Binotto" xmlUrl="https://news.google.com/rss/search?q=Mattia+Binotto+Audi+Sauber&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
-    </outline>
-    <outline text="YouTube Vlog" title="YouTube Vlog">
-      <outline type="rss" text="Formule 1 Magazine NL" title="Formule 1 Magazine NL" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCbA_bLd_Z6w0-g4xXj5p97A" language="NL" source_type="Vlog"/>
-      <outline type="rss" text="F1 Official Channel" title="F1 Official Channel" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCB_qr75-ydFVKSF9Dmo6izg" language="EN" source_type="Vlog"/>
-      <outline type="rss" text="Tommo F1" title="Tommo F1" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCmQ_k3fB7gW0eG2jXNq9sjw" language="EN" source_type="Vlog"/>
-      <outline type="rss" text="Aldas F1" title="Aldas F1" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCT-E_e4b-K6P3C8vE5d7xDw" language="EN" source_type="Vlog"/>
-      <outline type="rss" text="Formel1.de YouTube" title="Formel1.de YouTube" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCaUq8Z8z5T8N5-U9zU9_vJw" language="DE" source_type="Vlog"/>
+    <outline text="Formula 1" title="Formula 1">
+      <outline text="Coureur" title="Coureur">
+        <outline type="rss" text="Max Verstappen" title="Max Verstappen" xmlUrl="https://news.google.com/rss/search?q=Max+Verstappen+Formule+1&amp;hl=nl&amp;gl=NL&amp;ceid=NL:nl" language="NL" source_type="Google Search"/>
+        <outline type="rss" text="Lewis Hamilton" title="Lewis Hamilton" xmlUrl="https://news.google.com/rss/search?q=Lewis+Hamilton+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Lando Norris" title="Lando Norris" xmlUrl="https://news.google.com/rss/search?q=Lando+Norris+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Charles Leclerc" title="Charles Leclerc" xmlUrl="https://news.google.com/rss/search?q=Charles+Leclerc+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="George Russell" title="George Russell" xmlUrl="https://news.google.com/rss/search?q=George+Russell+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Oscar Piastri" title="Oscar Piastri" xmlUrl="https://news.google.com/rss/search?q=Oscar+Piastri+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Fernando Alonso" title="Fernando Alonso" xmlUrl="https://news.google.com/rss/search?q=Fernando+Alonso+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Carlos Sainz" title="Carlos Sainz" xmlUrl="https://news.google.com/rss/search?q=Carlos+Sainz+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Kimi Antonelli" title="Kimi Antonelli" xmlUrl="https://news.google.com/rss/search?q=Kimi+Antonelli+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Nico Hulkenberg" title="Nico Hulkenberg" xmlUrl="https://news.google.com/rss/search?q=Nico+Huelkenberg+F1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
+        <outline type="rss" text="Liam Lawson" title="Liam Lawson" xmlUrl="https://news.google.com/rss/search?q=Liam+Lawson+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Franco Colapinto" title="Franco Colapinto" xmlUrl="https://news.google.com/rss/search?q=Franco+Colapinto+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Oliver Bearman" title="Oliver Bearman" xmlUrl="https://news.google.com/rss/search?q=Oliver+Bearman+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Gabriel Bortoleto" title="Gabriel Bortoleto" xmlUrl="https://news.google.com/rss/search?q=Gabriel+Bortoleto+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Isack Hadjar" title="Isack Hadjar" xmlUrl="https://news.google.com/rss/search?q=Isack+Hadjar+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Arvid Lindblad" title="Arvid Lindblad" xmlUrl="https://news.google.com/rss/search?q=Arvid+Lindblad+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+      </outline>
+      <outline text="FIA / F1 Management" title="FIA / F1 Management">
+        <outline type="rss" text="Mohammed Ben Sulayem" title="Mohammed Ben Sulayem" xmlUrl="https://news.google.com/rss/search?q=Mohammed+Ben+Sulayem+FIA&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Stefano Domenicali" title="Stefano Domenicali" xmlUrl="https://news.google.com/rss/search?q=Stefano+Domenicali+Formula+1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Nikolas Tombazis" title="Nikolas Tombazis" xmlUrl="https://news.google.com/rss/search?q=Nikolas+Tombazis+FIA&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+      </outline>
+      <outline text="Nieuwssite" title="Nieuwssite">
+        <outline type="rss" text="Formule1.nl" title="Formule1.nl" xmlUrl="https://www.formule1.nl/feed/" language="NL" source_type="Website"/>
+        <outline type="rss" text="Motorsport.com (NL)" title="Motorsport.com (NL)" xmlUrl="https://nl.motorsport.com/rss/f1/news/" language="NL" source_type="Website"/>
+        <outline type="rss" text="GPUpdate / RacingNews365" title="GPUpdate / RacingNews365" xmlUrl="https://racingnews365.nl/feed" language="NL" source_type="Website"/>
+        <outline type="rss" text="GPToday.net" title="GPToday.net" xmlUrl="https://www.gptoday.net/nl/rss" language="NL" source_type="Website"/>
+        <outline type="rss" text="Autosport.com" title="Autosport.com" xmlUrl="https://www.autosport.com/rss/f1/news/" language="EN" source_type="Website"/>
+        <outline type="rss" text="Motorsport.com (Global)" title="Motorsport.com (Global)" xmlUrl="https://www.motorsport.com/rss/f1/news/" language="EN" source_type="Website"/>
+        <outline type="rss" text="RaceFans.net" title="RaceFans.net" xmlUrl="https://www.racefans.net/feed/" language="EN" source_type="Website"/>
+        <outline type="rss" text="PlanetF1" title="PlanetF1" xmlUrl="https://www.planetf1.com/feed" language="EN" source_type="Website"/>
+        <outline type="rss" text="The Race" title="The Race" xmlUrl="https://the-race.com/feed/" language="EN" source_type="Website"/>
+        <outline type="rss" text="Motorsport-Total.com" title="Motorsport-Total.com" xmlUrl="https://www.motorsport-total.com/rss/f1" language="DE" source_type="Website"/>
+        <outline type="rss" text="Formel1.de" title="Formel1.de" xmlUrl="https://www.formel1.de/rss" language="DE" source_type="Website"/>
+        <outline type="rss" text="Auto Motor und Sport (F1)" title="Auto Motor und Sport (F1)" xmlUrl="https://www.auto-motor-und-sport.de/formel-1/rss.xml" language="DE" source_type="Website"/>
+      </outline>
+      <outline text="Oud-coureur" title="Oud-coureur">
+        <outline type="rss" text="Sebastian Vettel" title="Sebastian Vettel" xmlUrl="https://news.google.com/rss/search?q=Sebastian+Vettel+Formel+1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
+        <outline type="rss" text="Daniel Ricciardo" title="Daniel Ricciardo" xmlUrl="https://news.google.com/rss/search?q=Daniel+Ricciardo+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Kimi Raikkonen" title="Kimi Raikkonen" xmlUrl="https://news.google.com/rss/search?q=Kimi+Raikkonen+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Michael Schumacher" title="Michael Schumacher" xmlUrl="https://news.google.com/rss/search?q=Michael+Schumacher+Formel+1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
+        <outline type="rss" text="Jenson Button" title="Jenson Button" xmlUrl="https://news.google.com/rss/search?q=Jenson+Button+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Nico Rosberg" title="Nico Rosberg" xmlUrl="https://news.google.com/rss/search?q=Nico+Rosberg+Formel+1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
+        <outline type="rss" text="David Coulthard" title="David Coulthard" xmlUrl="https://news.google.com/rss/search?q=David+Coulthard+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+      </outline>
+      <outline text="Podcast" title="Podcast">
+        <outline type="rss" text="F1 aan Tafel" title="F1 aan Tafel" xmlUrl="https://feeds.buzzsprout.com/791533.rss" language="NL" source_type="Podcast"/>
+        <outline type="rss" text="The Race F1 Podcast" title="The Race F1 Podcast" xmlUrl="https://feeds.acast.com/public/shows/the-race-f1-podcast" language="EN" source_type="Podcast"/>
+        <outline type="rss" text="Beyond the Grid (Officieel F1)" title="Beyond the Grid (Officieel F1)" xmlUrl="https://feeds.megaphone.fm/beyond-the-grid" language="EN" source_type="Podcast"/>
+        <outline type="rss" text="F1: Chequered Flag (BBC)" title="F1: Chequered Flag (BBC)" xmlUrl="https://podcasts.files.bbci.co.uk/b007044l.rss" language="EN" source_type="Podcast"/>
+        <outline type="rss" text="Sky Sports F1 Podcast" title="Sky Sports F1 Podcast" xmlUrl="https://feeds.acast.com/public/shows/sky-sports-f1-podcast" language="EN" source_type="Podcast"/>
+        <outline type="rss" text="Starting Grid (Formel1.de)" title="Starting Grid (Formel1.de)" xmlUrl="https://startinggrid.podigee.io/feed/mp3" language="DE" source_type="Podcast"/>
+      </outline>
+      <outline text="Presentator / Analist" title="Presentator / Analist">
+        <outline type="rss" text="Will Buxton" title="Will Buxton" xmlUrl="https://news.google.com/rss/search?q=Will+Buxton+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Martin Brundle" title="Martin Brundle" xmlUrl="https://news.google.com/rss/search?q=Martin+Brundle+Sky+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Ted Kravitz" title="Ted Kravitz" xmlUrl="https://news.google.com/rss/search?q=Ted+Kravitz+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Robert Doornbos" title="Robert Doornbos" xmlUrl="https://news.google.com/rss/search?q=Robert+Doornbos+Formule+1&amp;hl=nl&amp;gl=NL&amp;ceid=NL:nl" language="NL" source_type="Google Search"/>
+        <outline type="rss" text="Amber Brantsen" title="Amber Brantsen" xmlUrl="https://news.google.com/rss/search?q=Amber+Brantsen+Viaplay+F1&amp;hl=nl&amp;gl=NL&amp;ceid=NL:nl" language="NL" source_type="Google Search"/>
+        <outline type="rss" text="Ralf Schumacher" title="Ralf Schumacher" xmlUrl="https://news.google.com/rss/search?q=Ralf+Schumacher+Sky+F1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
+        <outline type="rss" text="Jolyon Palmer" title="Jolyon Palmer" xmlUrl="https://news.google.com/rss/search?q=Jolyon+Palmer+F1+TV&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+      </outline>
+      <outline text="Reserve Coureur" title="Reserve Coureur">
+        <outline type="rss" text="Mick Schumacher" title="Mick Schumacher" xmlUrl="https://news.google.com/rss/search?q=Mick+Schumacher+F1&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
+        <outline type="rss" text="Jack Doohan" title="Jack Doohan" xmlUrl="https://news.google.com/rss/search?q=Jack+Doohan+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Felipe Drugovich" title="Felipe Drugovich" xmlUrl="https://news.google.com/rss/search?q=Felipe+Drugovich+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+      </outline>
+      <outline text="Team" title="Team">
+        <outline type="rss" text="Oracle Red Bull Racing" title="Oracle Red Bull Racing" xmlUrl="https://news.google.com/rss/search?q=Red+Bull+Racing+F1&amp;hl=nl&amp;gl=NL&amp;ceid=NL:nl" language="NL" source_type="Google Search"/>
+        <outline type="rss" text="Scuderia Ferrari" title="Scuderia Ferrari" xmlUrl="https://news.google.com/rss/search?q=Scuderia+Ferrari+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="McLaren F1 Team" title="McLaren F1 Team" xmlUrl="https://news.google.com/rss/search?q=McLaren+F1+Team&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Mercedes-AMG Petronas" title="Mercedes-AMG Petronas" xmlUrl="https://news.google.com/rss/search?q=Mercedes-AMG+F1+Team&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
+        <outline type="rss" text="Aston Martin Aramco" title="Aston Martin Aramco" xmlUrl="https://news.google.com/rss/search?q=Aston+Martin+F1+Team&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Alpine F1 Team" title="Alpine F1 Team" xmlUrl="https://news.google.com/rss/search?q=Alpine+F1+Team&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Williams Racing" title="Williams Racing" xmlUrl="https://news.google.com/rss/search?q=Williams+Racing+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="MoneyGram Haas F1" title="MoneyGram Haas F1" xmlUrl="https://news.google.com/rss/search?q=Haas+F1+Team&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Stake F1 Team / Audi" title="Stake F1 Team / Audi" xmlUrl="https://news.google.com/rss/search?q=Sauber+Audi+F1+Team&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
+        <outline type="rss" text="Visa Cash App RB" title="Visa Cash App RB" xmlUrl="https://news.google.com/rss/search?q=Racing+Bulls+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+      </outline>
+      <outline text="Teamleider" title="Teamleider">
+        <outline type="rss" text="Christian Horner" title="Christian Horner" xmlUrl="https://news.google.com/rss/search?q=Christian+Horner+F1&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Toto Wolff" title="Toto Wolff" xmlUrl="https://news.google.com/rss/search?q=Toto+Wolff+Mercedes&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
+        <outline type="rss" text="Frederic Vasseur" title="Frederic Vasseur" xmlUrl="https://news.google.com/rss/search?q=Frederic+Vasseur+Ferrari&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Andrea Stella" title="Andrea Stella" xmlUrl="https://news.google.com/rss/search?q=Andrea+Stella+McLaren&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="James Vowles" title="James Vowles" xmlUrl="https://news.google.com/rss/search?q=James+Vowles+Williams&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Mike Krack" title="Mike Krack" xmlUrl="https://news.google.com/rss/search?q=Mike+Krack+Aston+Martin&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
+        <outline type="rss" text="Ayao Komatsu" title="Ayao Komatsu" xmlUrl="https://news.google.com/rss/search?q=Ayao+Komatsu+Haas&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" language="EN" source_type="Google Search"/>
+        <outline type="rss" text="Mattia Binotto" title="Mattia Binotto" xmlUrl="https://news.google.com/rss/search?q=Mattia+Binotto+Audi+Sauber&amp;hl=de&amp;gl=DE&amp;ceid=DE:de" language="DE" source_type="Google Search"/>
+      </outline>
+      <outline text="YouTube Vlog" title="YouTube Vlog">
+        <outline type="rss" text="Formule 1 Magazine NL" title="Formule 1 Magazine NL" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCbA_bLd_Z6w0-g4xXj5p97A" language="NL" source_type="Vlog"/>
+        <outline type="rss" text="F1 Official Channel" title="F1 Official Channel" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCB_qr75-ydFVKSF9Dmo6izg" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Tommo F1" title="Tommo F1" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCmQ_k3fB7gW0eG2jXNq9sjw" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Aldas F1" title="Aldas F1" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCT-E_e4b-K6P3C8vE5d7xDw" language="EN" source_type="Vlog"/>
+        <outline type="rss" text="Formel1.de YouTube" title="Formel1.de YouTube" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCaUq8Z8z5T8N5-U9zU9_vJw" language="DE" source_type="Vlog"/>
+      </outline>
     </outline>
   </body>
 </opml>
